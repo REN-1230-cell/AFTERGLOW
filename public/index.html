@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#100916">
+<title>AFTERGLOW — Yumi is here</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css"></head>
+<body><div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<main class="app-shell">
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">✦</span> AFTERGLOW <small>Talk. Dream. Stay.</small></a>
+<div class="topbar-right"><span class="online-dot"></span><span>Yumi is here ♡</span><button class="icon-button" id="aboutButton" aria-label="About Afterglow">?</button></div></header>
+<section class="workspace">
+<section class="character-panel">
+<div class="character-backdrop" aria-hidden="true"></div>
+<div class="panel-label">✧ YOUR LITTLE CORNER OF THE INTERNET</div>
+<div class="character-stage" id="characterStage" role="button" tabindex="0" aria-label="Interact with Yumi">
+<div class="character-glow"></div><div class="character-art" id="characterArt"><img src="/yumi-scene.jpg" alt="Anime-style illustration of Yumi in her softly lit room"></div>
+<div class="float-star star-one">✦</div><div class="float-star star-two">♡</div><div class="tap-hint" id="tapHint">tap me ✦</div></div>
+<div class="character-caption"><div class="character-name">Yumi <span class="name-heart">♡</span></div><div class="character-subtitle">your shy little corner-dweller</div>
+<div class="mood-chip"><span class="mood-dot"></span><span id="moodText">In a mellow mood</span></div>
+<div class="character-note" id="characterNote">“Oh! You found the little corner I live in.”</div><div class="interaction-hint">Try tapping her portrait. She has reactions.</div></div>
+</section>
+<section class="chat-panel"><div class="chat-header"><div><div class="chat-title">A little conversation</div><div class="chat-subtitle">A website character with a lot to say.</div></div><button class="text-button" id="clearButton">New chat ↗</button></div>
+<div class="chat-messages" id="chatMessages" aria-live="polite"><div class="date-divider"><span>THE LITTLE CORNER IS OPEN</span></div></div>
+<div class="typing-row hidden" id="typingRow"><span class="typing-dots"><i></i><i></i><i></i></span><span>Yumi is thinking...</span></div>
+<div class="quick-prompts" id="quickPrompts"><button class="prompt-chip">Tell me something curious</button><button class="prompt-chip">What are you thinking about?</button><button class="prompt-chip">Surprise me</button></div>
+<form class="composer" id="chatForm"><input id="messageInput" type="text" maxlength="1200" placeholder="Type a message..." autocomplete="off" aria-label="Your message"><button class="send-button" type="submit" aria-label="Send message">➤</button></form>
+<div class="composer-foot"><span>✧ She may occasionally start a conversation herself.</span><span id="connectionStatus">Checking connection…</span></div>
+<div class="bottom-controls"><button id="aboutButton2" class="control-button">✦ About</button><button id="settingsButton" class="control-button">⚙ Settings</button><button id="moodButton" class="control-button">♥ Mood: Happy ♡</button><button id="darkButton" class="control-button">☾ Dark Mode</button></div>
+</section></section><footer class="footer"><span>— Yumi ♡ <span class="footer-sep">/</span> Powered by Gemini</span><span>...Let's keep talking. ♡</span></footer></main>
+<div class="modal-backdrop hidden" id="aboutModal"><section class="modal"><button class="modal-close" id="closeAbout" aria-label="Close">×</button><div class="modal-kicker">A NOTE FROM THE CORNER</div><h2>So… what is AFTERGLOW?</h2><p>AFTERGLOW is a small interactive character website. Yumi is an AI-generated character: she can chat, react to taps, and occasionally comment on the fact that she lives inside this page.</p><p>Her conversation context is kept temporarily by this demo server. She is a fictional AI character and cannot see anything outside this page.</p><p class="modal-small">Never paste your API key into the browser.</p></section></div>
+<script src="/app.js"></script></body></html>
